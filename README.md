@@ -1,8 +1,8 @@
-# ALEXalesha Scoop bucket
+# MechtaFork Scoop bucket
 
 ```
-scoop bucket add alexalesha https://github.com/ALEXalesha/scoop-bucket
-scoop install alexalesha/alexalesha-cursors
+scoop bucket add mechtafork https://github.com/MechtaFork/scoop-bucket
+scoop install mechtafork/alexalesha-cursors
 ```
 
-- `alexalesha-cursors` - [ALEXalesha Cursors](https://github.com/ALEXalesha/Cursors): 24 Windows 11 concept style cursor schemes (installer, current user).
+- `alexalesha-cursors` - [MechtaFork Cursors](https://github.com/MechtaFork/Cursors): 24 Windows 11 concept style cursor schemes (installer, current user).

@@ -1,9 +1,9 @@
 {
   "version": "1.2.0",
   "description": "Windows 11 concept style cursor schemes (24 schemes, 17 roles).",
-  "homepage": "https://github.com/ALEXalesha/Cursors",
+  "homepage": "https://github.com/MechtaFork/Cursors",
   "license": "CC-BY-4.0",
-  "url": "https://github.com/ALEXalesha/Cursors/releases/download/v1.2.0/ALEXalesha-Cursors-Setup-1.2.0.exe",
+  "url": "https://github.com/MechtaFork/Cursors/releases/download/v1.2.0/ALEXalesha-Cursors-Setup-1.2.0.exe",
   "hash": "376b037a28361cbc3dd15d6a947eff1a3d03235621963b7bf47b5fc798a2458e",
   "installer": {
     "script": [
